@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>胸椎神経節の安全な刺鍼</title>
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --text-primary: #2c2c2a;
+    --text-secondary: #5f5e5a;
+    --text-tertiary: #888780;
+    --border: #e0ddd4;
+    --border-strong: #b4b2a9;
+    --accent: #185FA5;
+    --accent-light: #E6F1FB;
+    --warn: #BA7517;
+    --warn-light: #FAEEDA;
+    --danger: #A32D2D;
+    --danger-light: #FCEBEB;
+    --success: #3B6D11;
+    --success-light: #EAF3DE;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    line-height: 1.8;
+    color: var(--text-primary);
+    background: var(--bg);
+    margin: 0;
+    padding: 0;
+  }
+  .container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 32px;
+    background: var(--surface);
+  }
+  header {
+    text-align: center;
+    padding-bottom: 32px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid var(--border);
+  }
+  header h1 {
+    font-size: 26px;
+    font-weight: 500;
+    margin: 0 0 8px;
+    letter-spacing: 0.02em;
+  }
+  header .subtitle {
+    font-size: 16px;
+    color: var(--text-secondary);
+    margin: 0 0 12px;
+  }
+  header .meta {
+    font-size: 13px;
+    color: var(--text-tertiary);
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--accent);
+    margin: 48px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin: 28px 0 12px;
+  }
+  p {
+    margin: 0 0 12px;
+    font-size: 15px;
+  }
+  ul {
+    margin: 0 0 16px;
+    padding-left: 24px;
+    font-size: 15px;
+  }
+  ul li {
+    margin-bottom: 6px;
+  }
+  .label-line {
+    margin: 0 0 8px;
+    font-size: 15px;
+  }
+  .label-line strong {
+    font-weight: 500;
+    color: var(--text-primary);
+  }
+  .callout {
+    background: var(--warn-light);
+    border-left: 4px solid var(--warn);
+    padding: 14px 18px;
+    margin: 20px 0;
+    font-size: 14px;
+    color: #633806;
+    border-radius: 0 6px 6px 0;
+  }
+  .callout-danger {
+    background: var(--danger-light);
+    border-left-color: var(--danger);
+    color: #791F1F;
+  }
+  .callout-info {
+    background: var(--accent-light);
+    border-left-color: var(--accent);
+    color: #0C447C;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent-light);
+    font-weight: 500;
+    color: #0C447C;
+  }
+  tr.highlight td {
+    background: var(--warn-light);
+    font-weight: 500;
+  }
+  .figure {
+    margin: 32px 0;
+    padding: 24px;
+    background: #fcfcfa;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .figure-caption {
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-align: center;
+    margin-top: 12px;
+    font-style: italic;
+  }
+  .figure svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-tertiary);
+    text-align: center;
+  }
+  .toc {
+    background: #fcfcfa;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px 28px;
+    margin-bottom: 40px;
+  }
+  .toc h3 {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+  }
+  .toc ol {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14px;
+    line-height: 2;
+  }
+  .toc a {
+    color: var(--text-primary);
+    text-decoration: none;
+  }
+  .toc a:hover {
+    color: var(--accent);
+  }
+  @media print {
+    body { background: white; }
+    .container { padding: 20px; }
+  }
+  @media (max-width: 640px) {
+    .container { padding: 24px 16px; }
+    header h1 { font-size: 20px; }
+    h2 { font-size: 17px; }
+    table { font-size: 13px; }
+    th, td { padding: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<header>
+  <h1>胸椎神経節の安全な刺鍼</h1>
+  <p class="subtitle">華佗夾脊穴による交感神経節アプローチ T1〜L3（T4フォーカス）</p>
+  <p class="meta">作成日：2026年4月19日</p>
+</header>
+
+<div class="toc">
+  <h3>目次</h3>
+  <ol>
+    <li><a href="#intro">はじめに</a></li>
+    <li><a href="#anatomy">解剖学的背景：胸部交感神経幹</a></li>
+    <li><a href="#fig1">図1：胸椎横断面 — 背側からの刺鍼経路</a></li>
+    <li><a href="#t4">T4をメインに据える臨床的意味</a></li>
+    <li><a href="#fig2">図2：華佗夾脊穴 T1〜L3 ＋ 交感神経支配領域</a></li>
+    <li><a href="#levels">レベル別対応表</a></li>
+    <li><a href="#technique">刺鍼手技と深度</a></li>
+    <li><a href="#risk">リスクと合併症</a></li>
+    <li><a href="#checklist">実施時のチェックリスト</a></li>
+    <li><a href="#summary">まとめ</a></li>
+    <li><a href="#refs">参考文献</a></li>
+  </ol>
+</div>
+
+<section id="intro">
+<h2>1. はじめに</h2>
+<p>本文書は、起立筋外縁（または夾脊線）から胸椎椎体に向けて刺鍼し、交感神経幹（椎傍神経節）を狙う手技について、解剖学・深度・リスク・臨床応用を整理したブリーフィングです。T4を臨床的メインターゲットに据え、T1〜L3の華佗夾脊穴全体で自律神経調整を設計することを想定しています。</p>
+<div class="callout callout-info">
+本資料は鍼灸師国家資格保持者向けの臨床参考資料です。実施にあたっては各自の判断と責任において行ってください。
+</div>
+</section>
+
+<section id="anatomy">
+<h2>2. 解剖学的背景：胸部交感神経幹（幹神経節）</h2>
+
+<h3>2-1. 位置と走行</h3>
+<p>交感神経の節前線維はT1〜L2（L3）の脊髄側角から出て、白交通枝を経由して交感神経幹に入ります。交感神経幹は数珠状に並んだ幹神経節（椎傍神経節）から構成され、脊椎の両側を縦走します。胸部においては、<strong>椎体の前外側・肋骨頭のやや前方</strong>に位置します。</p>
+
+<h3>2-2. 支配領域の目安</h3>
+<ul>
+  <li><strong>T1〜T5</strong>：頭頸部（一部T1〜T3/4）、上肢、心臓・気管支・肺など横隔膜より上の臓器</li>
+  <li><strong>T6〜T12</strong>：腹部・骨盤の内臓（T6以降の節前線維は幹神経節を素通りして腹腔神経節・上下腸間膜動脈神経節でシナプス）</li>
+  <li><strong>T10〜L2</strong>：下肢の交感神経、骨盤内臓、生殖器</li>
+</ul>
+
+<h3>2-3. 刺入経路上の組織層(背側から腹側へ)</h3>
+<ol style="font-size: 15px; padding-left: 24px;">
+  <li>皮膚・皮下脂肪</li>
+  <li>僧帽筋／広背筋／菱形筋(浅層)</li>
+  <li>脊柱起立筋(最長筋・腸肋筋)</li>
+  <li>横突棘筋群(多裂筋・回旋筋・半棘筋)</li>
+  <li>横突起・肋骨頭・椎体外側</li>
+  <li>交感神経幹(椎体前外側・肋骨頭前方)</li>
+  <li>壁側胸膜 → 肺(交感神経幹のすぐ前外方)</li>
+</ol>
+
+<div class="callout callout-danger">
+<strong>最重要：</strong>交感神経幹のすぐ隣に胸膜と肺があります。これがこの手技における最大の注意点です。
+</div>
+</section>
+
+<!-- 図1：胸椎横断面 -->
+<section id="fig1">
+<div class="figure">
+<svg viewBox="0 0 680 560" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="arrow1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+
+<text x="340" y="30" text-anchor="middle" font-size="16" font-weight="500" fill="#2c2c2a">胸椎横断面 — 背側からの刺鍼経路</text>
+
+<ellipse cx="340" cy="290" rx="200" ry="160" fill="none" stroke="#888780" stroke-width="0.5" opacity="0.3" stroke-dasharray="3 3"/>
+
+<!-- 椎体 -->
+<path d="M 300 230 L 380 230 L 390 280 L 370 310 L 310 310 L 290 280 Z" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="265" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">椎体</text>
+<text x="340" y="283" text-anchor="middle" font-size="12" fill="#444441">vertebral body</text>
+
+<!-- 脊柱管 -->
+<rect x="325" y="310" width="30" height="50" rx="2" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<ellipse cx="340" cy="340" rx="40" ry="30" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="345" text-anchor="middle" font-size="12" fill="#444441">脊柱管</text>
+
+<!-- 棘突起 -->
+<polygon points="340,370 330,395 350,395" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="420" text-anchor="middle" font-size="12" fill="#444441">棘突起</text>
+
+<!-- 横突起 -->
+<ellipse cx="240" cy="260" rx="28" ry="14" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="240" y="264" text-anchor="middle" font-size="12" fill="#444441">横突起</text>
+
+<ellipse cx="440" cy="260" rx="28" ry="14" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="440" y="264" text-anchor="middle" font-size="12" fill="#444441">横突起</text>
+
+<!-- 肋骨 -->
+<path d="M 210 240 Q 170 225 140 245 Q 120 265 115 290" stroke="#888780" stroke-width="1" fill="none" opacity="0.5"/>
+<path d="M 470 240 Q 510 225 540 245 Q 560 265 565 290" stroke="#888780" stroke-width="1" fill="none" opacity="0.5"/>
+<text x="130" y="275" font-size="12" fill="#444441" opacity="0.7">肋骨</text>
+<text x="550" y="275" font-size="12" fill="#444441" opacity="0.7">肋骨</text>
+
+<!-- 交感神経節 -->
+<circle cx="290" cy="305" r="6" fill="#F4C0D1" stroke="#993556" stroke-width="0.5"/>
+<circle cx="390" cy="305" r="6" fill="#F4C0D1" stroke="#993556" stroke-width="0.5"/>
+
+<rect x="440" y="340" width="180" height="20" rx="4" fill="#FBEAF0" stroke="#993556" stroke-width="0.5"/>
+<text x="530" y="354" text-anchor="middle" font-size="12" fill="#72243E">交感神経幹・神経節</text>
+<line x1="395" y1="305" x2="440" y2="345" stroke="#993556" stroke-width="0.5" stroke-dasharray="2 2"/>
+
+<!-- 胸膜 -->
+<path d="M 160 325 Q 250 345 320 360 L 360 360 Q 430 345 520 325" stroke="#378ADD" stroke-width="1.5" fill="none" opacity="0.6"/>
+<text x="340" y="378" text-anchor="middle" font-size="12" fill="#185FA5">壁側胸膜</text>
+<path d="M 180 340 Q 260 360 320 370 L 360 370 Q 420 360 500 340" stroke="#378ADD" stroke-width="0.5" fill="#E6F1FB" opacity="0.3"/>
+
+<!-- 脊柱起立筋 -->
+<rect x="180" y="150" width="320" height="40" rx="4" fill="#FAC775" stroke="#BA7517" stroke-width="0.5"/>
+<text x="340" y="168" text-anchor="middle" font-size="14" font-weight="500" fill="#854F0B">脊柱起立筋(最長筋・腸肋筋)</text>
+<text x="340" y="184" text-anchor="middle" font-size="12" fill="#633806">erector spinae</text>
+
+<rect x="280" y="190" width="120" height="30" rx="4" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5" opacity="0.7"/>
+<text x="340" y="209" text-anchor="middle" font-size="12" fill="#633806">横突棘筋群(深層)</text>
+
+<!-- 皮膚・皮下脂肪 -->
+<rect x="40" y="80" width="600" height="30" rx="4" fill="none" stroke="#888780" stroke-width="0.5" stroke-dasharray="2 2" opacity="0.4"/>
+<text x="340" y="100" text-anchor="middle" font-size="12" fill="#444441" opacity="0.6">皮膚・皮下脂肪</text>
+
+<!-- 刺入経路 -->
+<line x1="200" y1="115" x2="280" y2="245" stroke="#E24B4A" stroke-width="2" marker-end="url(#arrow1)"/>
+<circle cx="200" cy="115" r="4" fill="#E24B4A"/>
+<text x="195" y="108" text-anchor="end" font-size="12" fill="#A32D2D" font-weight="500">刺入点</text>
+<text x="195" y="122" text-anchor="end" font-size="12" fill="#A32D2D">起立筋外縁</text>
+
+<text x="220" y="175" font-size="12" fill="#A32D2D">斜刺</text>
+<text x="220" y="190" font-size="12" fill="#A32D2D">約30°内下方</text>
+
+<text x="40" y="480" font-size="12" fill="#5F5E5A">※ 背側から見た水平断面。左側が刺鍼経路を示す</text>
+<text x="40" y="500" font-size="12" fill="#5F5E5A">※ 交感神経幹は椎体側方・肋骨頭の前方に位置</text>
+<text x="40" y="520" font-size="12" fill="#5F5E5A">※ 胸膜は交感神経幹のすぐ前外方を覆う</text>
+</svg>
+<p class="figure-caption">図1：胸椎横断面における交感神経幹と刺鍼経路の解剖関係</p>
+</div>
+</section>
+
+<section id="t4">
+<h2>3. T4をメインに据える臨床的意味</h2>
+<p>T4レベルの交感神経節は、<strong>心臓・気管支・肺</strong>への影響ラインの中心に位置します。T1〜T5の心肺領域のちょうど真ん中にあたり、自律神経調整の「ハブ」として機能します。</p>
+
+<h3>3-1. T4で響く主な症状群</h3>
+<ul>
+  <li>動悸・不整脈・胸苦しさ</li>
+  <li>喘息・慢性咳嗽・呼吸困難</li>
+  <li>肩背部のこわばり(心肺の体性自律反射として)</li>
+  <li>自律神経失調による上半身症状</li>
+  <li>ストレス性の交感神経過緊張</li>
+</ul>
+
+<h3>3-2. T4単穴ではなく「面」で捉える設計</h3>
+<p>T4単穴で響きを取るよりも、<strong>T3・T4・T5の3レベル×左右で1つのフィールド</strong>として扱うのが臨床的には現実的です。段階設計として以下を推奨します。</p>
+<p class="label-line"><strong>基本セット：</strong>T3・T4・T5の左右6穴(心肺ゾーンを面で捉える)</p>
+<p class="label-line"><strong>拡張セット：</strong>上をT1〜T5、下をT9〜T12まで広げて上下でバランスを取る</p>
+<p class="label-line"><strong>フルセット：</strong>T1〜L2までの標準34穴</p>
+</section>
+
+<!-- 図2：華佗夾脊穴 T1〜L3 -->
+<section id="fig2">
+<div class="figure">
+<svg viewBox="0 0 680 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+
+<text x="340" y="30" text-anchor="middle" font-size="16" font-weight="500" fill="#2c2c2a">華佗夾脊穴 T1〜L3 ＋ 交感神経支配領域</text>
+<text x="340" y="50" text-anchor="middle" font-size="12" fill="#5F5E5A">棘突起外方0.5寸・左右対称・計34穴</text>
+
+<line x1="340" y1="80" x2="340" y2="840" stroke="#888780" stroke-width="0.5" stroke-dasharray="2 2" opacity="0.3"/>
+
+<!-- T1 -->
+<rect x="310" y="90" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="110" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T1</text>
+<circle cx="305" cy="105" r="4" fill="#534AB7"/>
+<circle cx="375" cy="105" r="4" fill="#534AB7"/>
+<text x="400" y="109" font-size="12" fill="#5F5E5A">頭頸部・上肢・心肺</text>
+
+<!-- T2 -->
+<rect x="310" y="125" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="145" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T2</text>
+<circle cx="305" cy="140" r="4" fill="#534AB7"/>
+<circle cx="375" cy="140" r="4" fill="#534AB7"/>
+<text x="400" y="144" font-size="12" fill="#5F5E5A">上肢・気管支・心臓</text>
+
+<!-- T3 -->
+<rect x="310" y="160" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="180" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T3</text>
+<circle cx="305" cy="175" r="4" fill="#534AB7"/>
+<circle cx="375" cy="175" r="4" fill="#534AB7"/>
+<text x="400" y="179" font-size="12" fill="#5F5E5A">気管支・肺</text>
+
+<!-- T4 メイン -->
+<rect x="290" y="195" width="100" height="40" rx="4" fill="#FAC775" stroke="#854F0B" stroke-width="2"/>
+<text x="340" y="215" text-anchor="middle" font-size="14" font-weight="500" fill="#412402">T4</text>
+<text x="340" y="229" text-anchor="middle" font-size="12" fill="#633806">メインターゲット</text>
+<circle cx="285" cy="215" r="6" fill="#BA7517" stroke="#412402" stroke-width="1"/>
+<circle cx="395" cy="215" r="6" fill="#BA7517" stroke="#412402" stroke-width="1"/>
+<text x="415" y="219" font-size="12" font-weight="500" fill="#633806">心臓・気管支・肺</text>
+
+<!-- T5 -->
+<rect x="310" y="240" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="260" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T5</text>
+<circle cx="305" cy="255" r="4" fill="#534AB7"/>
+<circle cx="375" cy="255" r="4" fill="#534AB7"/>
+<text x="400" y="259" font-size="12" fill="#5F5E5A">心肺(横隔膜上境界)</text>
+
+<!-- T6 -->
+<rect x="310" y="275" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="295" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T6</text>
+<circle cx="305" cy="290" r="4" fill="#1D9E75"/>
+<circle cx="375" cy="290" r="4" fill="#1D9E75"/>
+<text x="400" y="294" font-size="12" fill="#5F5E5A">胃・肝・胆</text>
+
+<!-- T7 -->
+<rect x="310" y="310" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="330" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T7</text>
+<circle cx="305" cy="325" r="4" fill="#1D9E75"/>
+<circle cx="375" cy="325" r="4" fill="#1D9E75"/>
+<text x="400" y="329" font-size="12" fill="#5F5E5A">胃・十二指腸・膵</text>
+
+<!-- T8 -->
+<rect x="310" y="345" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="365" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T8</text>
+<circle cx="305" cy="360" r="4" fill="#1D9E75"/>
+<circle cx="375" cy="360" r="4" fill="#1D9E75"/>
+<text x="400" y="364" font-size="12" fill="#5F5E5A">肝・胆・膵・脾</text>
+
+<!-- T9 -->
+<rect x="310" y="380" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="400" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T9</text>
+<circle cx="305" cy="395" r="4" fill="#1D9E75"/>
+<circle cx="375" cy="395" r="4" fill="#1D9E75"/>
+<text x="400" y="399" font-size="12" fill="#5F5E5A">副腎・小腸</text>
+
+<!-- T10 -->
+<rect x="310" y="415" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="435" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T10</text>
+<circle cx="305" cy="430" r="4" fill="#1D9E75"/>
+<circle cx="375" cy="430" r="4" fill="#1D9E75"/>
+<text x="400" y="434" font-size="12" fill="#5F5E5A">小腸・腎・下肢開始</text>
+
+<!-- T11 -->
+<rect x="310" y="450" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="470" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T11</text>
+<circle cx="305" cy="465" r="4" fill="#1D9E75"/>
+<circle cx="375" cy="465" r="4" fill="#1D9E75"/>
+<text x="400" y="469" font-size="12" fill="#5F5E5A">腎・大腸・下肢</text>
+
+<!-- T12 -->
+<rect x="310" y="485" width="60" height="30" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="505" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">T12</text>
+<circle cx="305" cy="500" r="4" fill="#1D9E75"/>
+<circle cx="375" cy="500" r="4" fill="#1D9E75"/>
+<text x="400" y="504" font-size="12" fill="#5F5E5A">大腸・膀胱・下肢</text>
+
+<!-- 境界線 -->
+<line x1="270" y1="525" x2="410" y2="525" stroke="#888780" stroke-width="0.5" stroke-dasharray="3 3" opacity="0.4"/>
+<text x="420" y="528" font-size="12" fill="#5F5E5A" opacity="0.7">胸椎／腰椎境</text>
+
+<!-- L1 -->
+<rect x="305" y="535" width="70" height="35" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="557" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">L1</text>
+<circle cx="300" cy="552" r="4" fill="#D4537E"/>
+<circle cx="380" cy="552" r="4" fill="#D4537E"/>
+<text x="405" y="556" font-size="12" fill="#5F5E5A">骨盤内臓・下肢</text>
+
+<!-- L2 -->
+<rect x="305" y="580" width="70" height="35" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+<text x="340" y="602" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A">L2</text>
+<circle cx="300" cy="597" r="4" fill="#D4537E"/>
+<circle cx="380" cy="597" r="4" fill="#D4537E"/>
+<text x="405" y="601" font-size="12" fill="#5F5E5A">生殖器・下肢</text>
+
+<!-- L3 -->
+<rect x="305" y="625" width="70" height="35" rx="3" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5" stroke-dasharray="2 2" opacity="0.7"/>
+<text x="340" y="647" text-anchor="middle" font-size="14" font-weight="500" fill="#2C2C2A" opacity="0.7">L3</text>
+<circle cx="300" cy="642" r="4" fill="#D4537E" opacity="0.6"/>
+<circle cx="380" cy="642" r="4" fill="#D4537E" opacity="0.6"/>
+<text x="405" y="646" font-size="12" fill="#5F5E5A" opacity="0.7">下肢(交感神経末端)</text>
+
+<!-- 凡例 -->
+<rect x="40" y="700" width="600" height="170" rx="8" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="0.5" opacity="0.3"/>
+<text x="60" y="725" font-size="14" font-weight="500" fill="#2C2C2A">凡例</text>
+<circle cx="70" cy="748" r="5" fill="#534AB7"/>
+<text x="85" y="752" font-size="12" fill="#444441">T1〜T5：心肺・上肢・頭頸部系(横隔膜より上)</text>
+<circle cx="70" cy="770" r="5" fill="#1D9E75"/>
+<text x="85" y="774" font-size="12" fill="#444441">T6〜T12：腹部内臓系(横隔膜より下)</text>
+<circle cx="70" cy="792" r="5" fill="#D4537E"/>
+<text x="85" y="796" font-size="12" fill="#444441">L1〜L3：骨盤内臓・下肢・生殖器系</text>
+<circle cx="70" cy="814" r="6" fill="#BA7517" stroke="#412402" stroke-width="1"/>
+<text x="85" y="818" font-size="12" fill="#444441">T4：メインターゲット(心臓・肺・気管支)</text>
+<text x="60" y="844" font-size="12" fill="#5F5E5A">計34穴(左右17対)＋L3追加で計38穴</text>
+</svg>
+<p class="figure-caption">図2：華佗夾脊穴 T1〜L3 の全体マップと交感神経支配領域</p>
+</div>
+</section>
+
+<section id="levels">
+<h2>4. T1〜L3 華佗夾脊穴レベル別対応表</h2>
+
+<h3>4-1. 取穴ルール</h3>
+<p class="label-line"><strong>位置：</strong>第1胸椎〜第5腰椎の各棘突起下縁、正中から外方0.5寸(約1.5cm)</p>
+<p class="label-line"><strong>標準穴数：</strong>T1〜L5で左右34穴(頸椎を含める流派もあり)</p>
+<p class="label-line"><strong>取穴の目安：</strong>棘突起直下を触知 → 指幅0.5寸外側に圧痛・硬結点を探る</p>
+
+<h3>4-2. レベル別支配領域一覧</h3>
+<table>
+<thead>
+<tr><th style="width: 15%;">レベル</th><th style="width: 35%;">主な支配領域</th><th style="width: 50%;">臨床応用</th></tr>
+</thead>
+<tbody>
+<tr><td>T1</td><td>頭頸部・上肢・心肺</td><td>頭痛、顔面症状、上肢しびれ</td></tr>
+<tr><td>T2</td><td>上肢・気管支・心臓</td><td>上肢症状、動悸、気管支</td></tr>
+<tr><td>T3</td><td>気管支・肺</td><td>喘息、咳嗽、呼吸器</td></tr>
+<tr class="highlight"><td>T4 ★</td><td>心臓・気管支・肺</td><td>動悸、喘息、胸苦しさ、自律神経失調</td></tr>
+<tr><td>T5</td><td>心肺(横隔膜上境界)</td><td>心肺症状、胸部症状</td></tr>
+<tr><td>T6</td><td>胃・肝・胆</td><td>胃痛、逆流、上腹部症状</td></tr>
+<tr><td>T7</td><td>胃・十二指腸・膵</td><td>消化器症状、胃酸過多</td></tr>
+<tr><td>T8</td><td>肝・胆・膵・脾</td><td>肝胆系、消化不良</td></tr>
+<tr><td>T9</td><td>副腎・小腸</td><td>ストレス、副腎疲労</td></tr>
+<tr><td>T10</td><td>小腸・腎・下肢開始</td><td>小腸、腎、下肢冷え</td></tr>
+<tr><td>T11</td><td>腎・大腸・下肢</td><td>腎症状、便秘下痢</td></tr>
+<tr><td>T12</td><td>大腸・膀胱・下肢</td><td>下腹部、排泄、下肢</td></tr>
+<tr><td>L1</td><td>骨盤内臓・下肢</td><td>骨盤症状、下肢しびれ</td></tr>
+<tr><td>L2</td><td>生殖器・下肢</td><td>月経痛、生殖器、下肢冷え</td></tr>
+<tr><td>L3</td><td>下肢(交感神経末端)</td><td>下肢症状(流派により含む)</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="technique">
+<h2>5. 刺鍼手技と深度</h2>
+
+<h3>5-1. レベル別の深度・方向・鍼の目安</h3>
+<table>
+<thead>
+<tr><th>部位</th><th>推奨深度</th><th>刺入方向</th><th>使用鍼</th></tr>
+</thead>
+<tbody>
+<tr><td>頸胸移行部(T1〜T3)</td><td>10〜15mm</td><td>直刺、やや内下方</td><td>1寸3分〜1寸6分</td></tr>
+<tr class="highlight"><td>胸椎部(T4〜T12)</td><td>15〜25mm</td><td>直刺で椎体に当てる</td><td>1寸6分〜2寸</td></tr>
+<tr><td>腰椎部(L1〜L3)</td><td>25〜50mm</td><td>直刺または内下方</td><td>2寸〜3寸</td></tr>
+</tbody>
+</table>
+
+<h3>5-2. 胸椎部の安全原則</h3>
+<p>胸椎部はとにかく<strong>「椎体に当てて止める」</strong>が安全の肝です。肺・胸膜は交感神経幹のすぐ前外方にあるため、斜刺で迷い込むより、直刺で骨を「感じて」止める方が再現性が高くなります(北京堂浅野式の考え方)。</p>
+
+<h3>5-3. 文献上の安全刺入深度</h3>
+<ul>
+  <li>鍼の安全刺入深度：<strong>前胸部8〜26mm、背部20mm前後</strong>(日救急医会関東誌 2020)</li>
+  <li>肺尖部：皮膚から約20mmで肺に到達(東海スポーツ大報告)</li>
+  <li>華佗夾脊穴の一般的刺入：胸椎部0.5〜1寸(約15〜30mm)、腰椎部1〜2寸</li>
+  <li>超音波ガイド下傍脊椎ブロック(tPVB)：横突起下から約1.5cm追加進入で傍脊椎腔到達</li>
+  <li>tPVB全体の合併症率：約5%(気胸0.5〜1.1%、胸膜穿刺1.1%)</li>
+</ul>
+
+<h3>5-4. 倒八字刺入法 vs 夾脊直刺</h3>
+<p class="label-line"><strong>倒八字刺入法(伝統中国)：</strong>背兪穴(正中から1.5寸)から脊柱に向け45°で刺す。目分量で30°〜60°ブレる問題あり。30°だと反対側の肺、60°だと椎体に当たって肺に刺さるリスクがある。</p>
+<p class="label-line"><strong>北京堂の安全代替法：</strong>棘突起外方5分(正中から約1.5cm)の夾脊穴を直刺し、椎体で止める。直刺ゆえに確実に骨で止まり、肺に入らない。</p>
+<div class="callout">
+「起立筋外縁(正中から1.5寸≒約4.5cm)から椎体に向けて斜刺で神経節を狙う」手技は倒八字系の古典手技に相当し、北京堂浅野式では危険性を理由に推奨されていません。自律神経調整が目的なら夾脊直刺の方が安全性・再現性ともに高いと判断されます。
+</div>
+</section>
+
+<section id="risk">
+<h2>6. リスクと合併症</h2>
+
+<h3>6-1. 主なリスク構造物</h3>
+<p class="label-line"><strong>胸膜・肺：</strong>交感神経幹の前外方すぐ。深度コントロールを誤ると即気胸</p>
+<p class="label-line"><strong>肋間動静脈・神経：</strong>肋骨下縁を走行(肋骨上縁が安全)</p>
+<p class="label-line"><strong>硬膜外腔・くも膜下腔：</strong>方向が内側寄りすぎると侵入の可能性</p>
+<p class="label-line"><strong>脊髄神経根：</strong>椎間孔付近で電撃様放散痛が出たら即引き抜き方向変更</p>
+
+<h3>6-2. 気胸の症状</h3>
+<p>刺鍼後<strong>20分〜数時間で出る胸痛、呼吸困難、激しい咳、深呼吸時痛</strong>。夜間発症も多い報告があります。</p>
+
+<h3>6-3. 文献報告されている事故パターン</h3>
+<ul>
+  <li>痩せ型・背が高い若年男性は胸壁が薄く気胸リスクが高い</li>
+  <li>置鍼中のタオル重みで鍼が押し込まれ気胸発症した事例あり</li>
+  <li>刺鍼中に患者が動いて気胸</li>
+  <li>両側性気胸：1975〜2002年で鍼灸賠償保険絡み130件(山下ら)</li>
+  <li>40mm鍼使用の両側気胸例あり(日救急医会関東誌)</li>
+</ul>
+
+<h3>6-4. 相対的禁忌・要注意患者</h3>
+<ul>
+  <li>痩せ型・背の高い男性(胸壁が薄い)</li>
+  <li>慢性喘息・COPD患者</li>
+  <li>気胸既往</li>
+  <li>高齢で背中の筋量が著しく低下している患者</li>
+  <li>抗凝固薬服用中(血腫リスク)</li>
+</ul>
+</section>
+
+<section id="checklist">
+<h2>7. 実施時のチェックリスト</h2>
+
+<h3>7-1. 施術前</h3>
+<ul>
+  <li>体型別の胸壁厚を触診で評価</li>
+  <li>気胸既往・呼吸器疾患の有無を確認</li>
+  <li>抗凝固薬服用の有無を確認</li>
+  <li>刺鍼中の動作制限を患者に明示</li>
+  <li>気胸症状(胸痛・呼吸困難)について施術後の説明責任を果たす</li>
+</ul>
+
+<h3>7-2. 施術中</h3>
+<ul>
+  <li>3寸鍼をいきなり使わず、段階的に深度を探る</li>
+  <li>直刺で椎体に当てて止める(北京堂式)</li>
+  <li>電撃様放散痛が出たら即引き抜き、方向を変更する</li>
+  <li>置鍼にタオルをかけない(重みで鍼が押し込まれるのを防ぐ)</li>
+  <li>置鍼中は施術者が退室しない、または頻繁に様子を確認</li>
+</ul>
+
+<h3>7-3. 施術後</h3>
+<ul>
+  <li>咳・胸痛・呼吸困難が出たら即受診を指示</li>
+  <li>特に夜間発症が多いことを説明</li>
+  <li>当日の激しい運動・入浴を控える指導</li>
+</ul>
+</section>
+
+<section id="summary">
+<h2>8. まとめ</h2>
+<p>T4をメインターゲットとした華佗夾脊穴による交感神経節アプローチは、自律神経調整の強力な手段となり得ます。ただし交感神経幹のすぐ前外方に胸膜・肺が存在するため、手技選択と深度管理が成否を分けます。</p>
+
+<h3>推奨される実施方針</h3>
+<ul>
+  <li>手技は<strong>北京堂式の「夾脊直刺・椎体で止める」</strong>を基本とする</li>
+  <li>T4単穴ではなく<strong>T3・T4・T5の3レベル×左右で面として捉える</strong></li>
+  <li>段階的に適応範囲を拡大(基本セット→拡張セット→フルセット)</li>
+  <li>痩せ型・呼吸器疾患既往患者は深度を控えめに</li>
+  <li>置鍼中のリスク管理(タオル禁止・退室禁止)を徹底</li>
+</ul>
+</section>
+
+<section id="refs">
+<h2>9. 参考文献・情報源</h2>
+<ul>
+  <li>交感神経幹解剖：脳科学辞典「脊髄神経」、Wikipedia「交感神経幹」</li>
+  <li>胸部傍脊椎ブロック：佐藤雅美「超音波ガイド下胸部傍脊椎ブロックの現状と今後」日本臨床麻酔学会誌 30(7)</li>
+  <li>鍼治療と気胸：山下仁ほか「鍼治療と両側性気胸」全日本鍼灸学会雑誌 54(2)</li>
+  <li>鍼の安全深度：日本救急医会関東誌 41(2), 2020年</li>
+  <li>北京堂浅野式：浅野周「超初心者用・鍼灸院治療マニュアル」、BABA鍼灸北京堂大阪サイト</li>
+  <li>夾脊穴解剖：二天堂鍼灸院「夾脊の刺鍼法」、医道の日本社「傍脊柱部刺鍼のススメ」</li>
+</ul>
+</section>
+
+<footer>
+胸椎神経節の安全な刺鍼 — 2026.04.19
+</footer>
+
+</div>
+
+</body>
+</html>
